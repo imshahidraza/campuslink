@@ -1,6 +1,7 @@
 # C-Link
 
-AI-powered campus-to-corporate placement platform, built for the BPUT Hackathon 2026 finals (Problem Statement 10).
+
+AI-powered campus-to-corporate placement platform, built for the BPUT Hackathon 2026 finals AND GOT 1ST PRIZE (Problem Statement 10).
 
 One system replaces spreadsheets, WhatsApp groups and manual shortlisting. It connects **students**, the **placement cell (TPO)** and **recruiters** from profile to joining. **AI advises, humans decide.**
 
